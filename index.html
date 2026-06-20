@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صيانة مصر | صيانة أجهزة منزلية معتمدة داخل المنزل</title>
+<meta name="description" content="صيانة مصر: فريق فني معتمد لصيانة الغسالات والثلاجات والتكييفات والبوتاجازات داخل منزلك، بضمان حقيقي وقطع غيار أصلية واستجابة فورية على مدار اليوم.">
+<meta name="keywords" content="صيانة غسالات, صيانة ثلاجات, صيانة تكييفات, صيانة بوتاجازات, صيانة أجهزة منزلية مصر">
+<meta property="og:title" content="صيانة مصر | صيانة أجهزة منزلية معتمدة">
+<meta property="og:description" content="فريق فني معتمد يصل إلى منزلك لإصلاح الغسالات والثلاجات والتكييفات والبوتاجازات بضمان حقيقي.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ============ DESIGN TOKENS ============ */
+  :root{
+    --ink-900:#0B1320;
+    --ink-800:#101C2B;
+    --ink-700:#1C2B3A;
+    --ink-600:#28384A;
+    --paper:#F7F5F0;
+    --paper-dim:#EDEAE2;
+    --signal:#FF5A1F;
+    --signal-dim:#D6491A;
+    --signal-glow:rgba(255,90,31,.35);
+    --mint:#34D399;
+    --mint-dim:#1F8F69;
+    --slate:#8B9BAE;
+    --slate-soft:#5C7286;
+    --line:rgba(139,155,174,.18);
+    --line-strong:rgba(139,155,174,.32);
+
+    --display:'Cairo', sans-serif;
+    --body:'IBM Plex Sans Arabic', sans-serif;
+
+    --radius-sm:10px;
+    --radius-md:16px;
+    --radius-lg:28px;
+    --shadow-soft: 0 20px 60px -25px rgba(0,0,0,.45);
+    --shadow-tight: 0 8px 24px -12px rgba(0,0,0,.35);
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink-900);
+    font-family:var(--body);
+    line-height:1.7;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;}
+  section{position:relative;}
+
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  h1,h2,h3,h4{
+    font-family:var(--display);
+    font-weight:800;
+    color:var(--ink-900);
+    line-height:1.25;
+  }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--display);
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:.5px;
+    color:var(--signal-dim);
+    background:rgba(255,90,31,.08);
+    border:1px solid rgba(255,90,31,.2);
+    padding:7px 16px;
+    border-radius:999px;
+    margin-bottom:18px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:7px;height:7px;border-radius:50%;
+    background:var(--signal);
+    box-shadow:0 0 0 4px rgba(255,90,31,.18);
+  }
+
+  /* Focus visibility */
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--signal);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ============ HEADER ============ */
+  .site-header{
+    position:fixed;
+    top:0; right:0; left:0;
+    z-index:200;
+    padding:18px 0;
+    transition:padding .35s ease, background .35s ease, box-shadow .35s ease;
+  }
+  .site-header.scrolled{
+    padding:11px 0;
+    background:rgba(247,245,240,.86);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    box-shadow:0 1px 0 var(--line-strong);
+  }
+  .header-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    font-family:var(--display);
+    font-weight:800;
+    font-size:19px;
+    color:var(--ink-900);
+  }
+  .brand-mark{
+    width:38px;height:38px;
+    border-radius:11px;
+    background:var(--ink-900);
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .brand-mark svg{width:20px;height:20px;}
+
+  .main-nav{
+    display:flex;
+    align-items:center;
+    gap:6px;
+  }
+  .main-nav a{
+    font-size:14.5px;
+    font-weight:600;
+    color:var(--ink-700);
+    padding:9px 15px;
+    border-radius:8px;
+    transition:background .2s ease, color .2s ease;
+  }
+  .main-nav a:hover{
+    background:rgba(11,19,32,.06);
+    color:var(--ink-900);
+  }
+
+  .header-cta{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:9px;
+    font-family:var(--display);
+    font-weight:700;
+    font-size:14.5px;
+    padding:13px 24px;
+    border-radius:11px;
+    transition:transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s ease, background .25s ease;
+    white-space:nowrap;
+  }
+  .btn-signal{
+    background:var(--signal);
+    color:#fff;
+    box-shadow:0 10px 26px -10px var(--signal-glow);
+  }
+  .btn-signal:hover{
+    transform:translateY(-2px);
+    box-shadow:0 16px 34px -10px var(--signal-glow);
+    background:var(--signal-dim);
+  }
+  .btn-ghost-dark{
+    background:var(--ink-900);
+    color:#fff;
+  }
+  .btn-ghost-dark:hover{
+    background:var(--ink-700);
+    transform:translateY(-2px);
+  }
+  .btn-outline{
+    border:1.5px solid var(--line-strong);
+    color:var(--ink-900);
+  }
+  .btn-outline:hover{
+    border-color:var(--ink-900);
+    background:rgba(11,19,32,.04);
+  }
+  .phone-pill{
+    display:none;
+    align-items:center;
+    gap:8px;
+    font-family:var(--display);
+    font-weight:700;
+    font-size:14.5px;
+    direction:ltr;
+  }
+
+  .nav-toggle{
+    display:none;
+    width:42px;height:42px;
+    border-radius:10px;
+    background:var(--ink-900);
+    align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .nav-toggle span, .nav-toggle::before, .nav-toggle::after{
+    content:'';
+    display:block;
+    width:18px;height:2px;
+    background:#fff;
+    border-radius:2px;
+    transition:transform .3s ease, opacity .3s ease;
+  }
+  .nav-toggle span{margin:4px 0;}
+
+  /* ============ HERO ============ */
+  .hero{
+    padding:158px 0 110px;
+    background:var(--ink-900);
+    position:relative;
+    overflow:hidden;
+    color:#fff;
+  }
+  .hero::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:
+      radial-gradient(ellipse 800px 500px at 85% -10%, rgba(255,90,31,.16), transparent 60%),
+      radial-gradient(ellipse 600px 500px at -5% 110%, rgba(52,211,153,.10), transparent 60%);
+    pointer-events:none;
+  }
+  .hero-grid-lines{
+    position:absolute;
+    inset:0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(ellipse 900px 600px at 70% 20%, black, transparent 75%);
+    opacity:.5;
+  }
+  .hero-inner{
+    position:relative;
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:60px;
+    align-items:center;
+  }
+  .hero-eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:var(--display);
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:.5px;
+    color:#FFB48A;
+    background:rgba(255,90,31,.12);
+    border:1px solid rgba(255,90,31,.3);
+    padding:7px 16px;
+    border-radius:999px;
+    margin-bottom:24px;
+  }
+  .hero-eyebrow .dot{
+    width:7px;height:7px;border-radius:50%;
+    background:var(--signal);
+    animation:pulse-dot 1.8s ease-in-out infinite;
+  }
+  @keyframes pulse-dot{
+    0%,100%{box-shadow:0 0 0 0 rgba(255,90,31,.5);}
+    50%{box-shadow:0 0 0 6px rgba(255,90,31,0);}
+  }
+  .hero h1{
+    color:#fff;
+    font-size:clamp(34px, 4.6vw, 54px);
+    font-weight:900;
+    line-height:1.22;
+    margin-bottom:22px;
+    letter-spacing:-.5px;
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--signal);
+    position:relative;
+  }
+  .hero-lede{
+    font-size:17.5px;
+    color:#B7C2CE;
+    max-width:520px;
+    margin-bottom:36px;
+  }
+  .hero-actions{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:14px;
+    margin-bottom:46px;
+  }
+  .btn-lg{
+    padding:16px 30px;
+    font-size:15.5px;
+    border-radius:13px;
+  }
+
+  .hero-trustline{
+    display:flex;
+    flex-wrap:wrap;
+    gap:28px;
+  }
+  .trust-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:13.5px;
+    font-weight:600;
+    color:#9AA8B6;
+  }
+  .trust-item svg{width:18px;height:18px;color:var(--mint);flex-shrink:0;}
+
+  /* --- The signature gauge panel --- */
+  .gauge-panel{
+    position:relative;
+    background:linear-gradient(165deg, var(--ink-700), var(--ink-800) 60%);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:var(--radius-lg);
+    padding:38px 32px 32px;
+    box-shadow:var(--shadow-soft);
+  }
+  .gauge-panel::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    border-radius:var(--radius-lg);
+    padding:1px;
+    background:linear-gradient(160deg, rgba(255,255,255,.18), transparent 40%);
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite:xor;
+    mask-composite:exclude;
+    pointer-events:none;
+  }
+  .gauge-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:26px;
+  }
+  .gauge-head h3{
+    color:#fff;
+    font-size:15px;
+    font-weight:700;
+  }
+  .gauge-live{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    font-size:11.5px;
+    font-weight:700;
+    color:var(--mint);
+    letter-spacing:.4px;
+  }
+  .gauge-live .dot{
+    width:6px;height:6px;border-radius:50%;
+    background:var(--mint);
+    animation:pulse-dot 1.6s ease-in-out infinite;
+  }
+
+  .gauge-wrap{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:14px 0 22px;
+  }
+  .gauge-svg{width:240px;height:150px;}
+  .gauge-readout{
+    text-align:center;
+    margin-top:-8px;
+  }
+  .gauge-readout .pct{
+    font-family:var(--display);
+    font-weight:900;
+    font-size:38px;
+    color:#fff;
+  }
+  .gauge-readout .pct span{color:var(--mint);}
+  .gauge-readout .label{
+    font-size:13px;
+    color:var(--slate);
+    font-weight:600;
+    margin-top:2px;
+  }
+
+  .gauge-stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:rgba(255,255,255,.08);
+    border-radius:14px;
+    overflow:hidden;
+    margin-top:8px;
+  }
+  .gauge-stat{
+    background:var(--ink-800);
+    padding:16px 10px;
+    text-align:center;
+  }
+  .gauge-stat .num{
+    font-family:var(--display);
+    font-weight:800;
+    font-size:20px;
+    color:#fff;
+  }
+  .gauge-stat .lbl{
+    font-size:11px;
+    color:var(--slate);
+    font-weight:600;
+    margin-top:3px;
+  }
+
+  /* ============ SECTION HEADERS ============ */
+  .section-head{
+    max-width:640px;
+    margin-bottom:54px;
+  }
+  .section-head.centered{
+    margin-left:auto;
+    margin-right:auto;
+    text-align:center;
+  }
+  .section-head h2{
+    font-size:clamp(26px, 3.2vw, 38px);
+    margin-bottom:14px;
+  }
+  .section-head p{
+    color:var(--slate-soft);
+    font-size:16px;
+  }
+
+  /* ============ PROBLEM / SOLUTION STRIP ============ */
+  .strip{
+    background:var(--paper-dim);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:46px 0;
+  }
+  .strip-row{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+  }
+  .strip-item{
+    display:flex;
+    align-items:center;
+    gap:14px;
+  }
+  .strip-icon{
+    width:46px;height:46px;
+    border-radius:12px;
+    background:var(--ink-900);
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .strip-icon svg{width:22px;height:22px;color:var(--signal);}
+  .strip-text strong{
+    display:block;
+    font-family:var(--display);
+    font-weight:700;
+    font-size:15px;
+    color:var(--ink-900);
+  }
+  .strip-text span{
+    font-size:13px;
+    color:var(--slate-soft);
+  }
+
+  /* ============ SERVICES ============ */
+  .services{
+    padding:120px 0;
+  }
+  .service-board{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:18px;
+  }
+  .service-card{
+    grid-column:span 1;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius-md);
+    padding:30px 26px;
+    position:relative;
+    overflow:hidden;
+    transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, border-color .35s ease;
+  }
+  .service-card:hover{
+    transform:translateY(-6px);
+    box-shadow:var(--shadow-tight);
+    border-color:transparent;
+  }
+  .service-card.featured{
+    grid-column:span 2;
+    background:var(--ink-900);
+    color:#fff;
+  }
+  .service-card.featured .service-desc{color:var(--slate);}
+  .service-card.featured .service-meter-track{background:rgba(255,255,255,.12);}
+  .service-card.featured .service-tag{
+    background:rgba(255,90,31,.16);
+    color:#FFB48A;
+    border-color:rgba(255,90,31,.3);
+  }
+
+  .service-top{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    margin-bottom:22px;
+  }
+  .service-icon{
+    width:50px;height:50px;
+    border-radius:13px;
+    background:var(--paper-dim);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .service-card.featured .service-icon{background:rgba(255,255,255,.08);}
+  .service-icon svg{width:25px;height:25px;color:var(--signal);}
+  .service-tag{
+    font-size:11px;
+    font-weight:700;
+    padding:5px 11px;
+    border-radius:999px;
+    background:rgba(52,211,153,.1);
+    color:var(--mint-dim);
+    border:1px solid rgba(52,211,153,.25);
+  }
+  .service-card h3{
+    font-size:19px;
+    margin-bottom:10px;
+  }
+  .service-card.featured h3{color:#fff;}
+  .service-desc{
+    font-size:14px;
+    color:var(--slate-soft);
+    margin-bottom:22px;
+  }
+  .service-meter{
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .service-meter-track{
+    flex:1;
+    height:5px;
+    border-radius:99px;
+    background:var(--paper-dim);
+    overflow:hidden;
+  }
+  .service-meter-fill{
+    height:100%;
+    border-radius:99px;
+    background:linear-gradient(90deg, var(--signal), #FFB48A);
+  }
+  .service-meter-label{
+    font-size:11.5px;
+    font-weight:700;
+    color:var(--slate-soft);
+    white-space:nowrap;
+  }
+  .service-card.featured .service-meter-label{color:var(--slate);}
+
+  .services-cta{
+    margin-top:30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:18px;
+    background:var(--paper-dim);
+    border:1px solid var(--line);
+    border-radius:var(--radius-md);
+    padding:22px 28px;
+  }
+  .services-cta p{
+    font-size:14.5px;
+    color:var(--slate-soft);
+  }
+  .services-cta strong{
+    display:block;
+    font-family:var(--display);
+    font-size:16px;
+    color:var(--ink-900);
+    margin-bottom:3px;
+  }
+
+  /* ============ PROCESS ============ */
+  .process{
+    padding:110px 0;
+    background:var(--ink-900);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .process::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:radial-gradient(ellipse 700px 500px at 10% 100%, rgba(255,90,31,.12), transparent 60%);
+  }
+  .process .section-head h2, .process .section-head p{color:#fff;}
+  .process .section-head p{color:var(--slate);}
+  .process-track{
+    position:relative;
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:22px;
+  }
+  .process-track::before{
+    content:'';
+    position:absolute;
+    top:27px; right:12.5%; left:12.5%;
+    height:1px;
+    background:repeating-linear-gradient(90deg, var(--line-strong) 0 8px, transparent 8px 16px);
+  }
+  .process-step{
+    position:relative;
+  }
+  .process-index{
+    width:56px;height:56px;
+    border-radius:50%;
+    background:var(--ink-700);
+    border:1px solid rgba(255,255,255,.12);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--display);
+    font-weight:800;
+    font-size:18px;
+    color:var(--signal);
+    margin-bottom:22px;
+    position:relative;
+    z-index:2;
+  }
+  .process-step h3{
+    color:#fff;
+    font-size:17px;
+    margin-bottom:9px;
+  }
+  .process-step p{
+    font-size:13.8px;
+    color:var(--slate);
+  }
+
+  /* ============ STATS BAND ============ */
+  .stats-band{
+    padding:0;
+    margin-top:-1px;
+  }
+  .stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    background:var(--ink-800);
+  }
+  .stat-cell{
+    padding:46px 24px;
+    text-align:center;
+    border-right:1px solid rgba(255,255,255,.08);
+  }
+  .stat-cell:first-child{border-right:none;}
+  .stat-num{
+    font-family:var(--display);
+    font-weight:900;
+    font-size:clamp(28px,3vw,40px);
+    color:#fff;
+  }
+  .stat-num span{color:var(--signal);}
+  .stat-lbl{
+    font-size:13px;
+    color:var(--slate);
+    font-weight:600;
+    margin-top:6px;
+  }
+
+  /* ============ WHY US ============ */
+  .why{
+    padding:120px 0;
+  }
+  .why-layout{
+    display:grid;
+    grid-template-columns:.85fr 1.15fr;
+    gap:64px;
+    align-items:start;
+  }
+  .why-visual{
+    position:sticky;
+    top:120px;
+    background:linear-gradient(165deg, var(--ink-900), var(--ink-700));
+    border-radius:var(--radius-lg);
+    padding:40px 30px;
+    color:#fff;
+    box-shadow:var(--shadow-soft);
+  }
+  .why-visual h3{
+    color:#fff;
+    font-size:20px;
+    margin-bottom:8px;
+  }
+  .why-visual p{
+    color:var(--slate);
+    font-size:14px;
+    margin-bottom:28px;
+  }
+  .warranty-badge{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:16px;
+    padding:20px;
+    margin-bottom:14px;
+  }
+  .warranty-badge .ring{
+    width:54px;height:54px;
+    border-radius:50%;
+    border:3px solid var(--mint);
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .warranty-badge .ring svg{width:24px;height:24px;color:var(--mint);}
+  .warranty-badge strong{
+    display:block;
+    font-size:14.5px;
+    font-weight:700;
+    color:#fff;
+    margin-bottom:2px;
+  }
+  .warranty-badge span{
+    font-size:12.5px;
+    color:var(--slate);
+  }
+
+  .why-list{
+    display:grid;
+    gap:16px;
+  }
+  .why-row{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+    padding:26px;
+    border:1px solid var(--line);
+    border-radius:var(--radius-md);
+    background:#fff;
+    transition:border-color .3s ease, box-shadow .3s ease;
+  }
+  .why-row:hover{
+    border-color:var(--signal);
+    box-shadow:var(--shadow-tight);
+  }
+  .why-num{
+    font-family:var(--display);
+    font-weight:900;
+    font-size:26px;
+    color:var(--paper-dim);
+    -webkit-text-stroke:1.5px var(--slate);
+    flex-shrink:0;
+    width:42px;
+  }
+  .why-row h3{
+    font-size:16.5px;
+    margin-bottom:7px;
+  }
+  .why-row p{
+    font-size:14px;
+    color:var(--slate-soft);
+  }
+
+  /* ============ TESTIMONIALS ============ */
+  .voices{
+    padding:120px 0;
+    background:var(--paper-dim);
+  }
+  .voices-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+  }
+  .voice-card{
+    background:#fff;
+    border-radius:var(--radius-md);
+    padding:28px 26px;
+    border:1px solid var(--line);
+  }
+  .voice-stars{
+    display:flex;
+    gap:3px;
+    margin-bottom:16px;
+  }
+  .voice-stars svg{width:15px;height:15px;color:var(--signal);}
+  .voice-text{
+    font-size:14.5px;
+    color:var(--ink-700);
+    margin-bottom:22px;
+    line-height:1.8;
+  }
+  .voice-who{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .voice-avatar{
+    width:42px;height:42px;
+    border-radius:50%;
+    background:var(--ink-900);
+    color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--display);
+    font-weight:700;
+    font-size:14px;
+    flex-shrink:0;
+  }
+  .voice-who strong{
+    display:block;
+    font-size:14px;
+    font-weight:700;
+  }
+  .voice-who span{
+    font-size:12px;
+    color:var(--slate-soft);
+  }
+
+  /* ============ FAQ ============ */
+  .faq{
+    padding:120px 0;
+  }
+  .faq-layout{
+    display:grid;
+    grid-template-columns:.7fr 1.3fr;
+    gap:64px;
+  }
+  .faq-side .eyebrow{margin-bottom:18px;}
+  .faq-side h2{
+    font-size:clamp(26px,3vw,36px);
+    margin-bottom:16px;
+  }
+  .faq-side p{
+    color:var(--slate-soft);
+    font-size:15px;
+    margin-bottom:26px;
+  }
+  .faq-list{
+    display:grid;
+    gap:12px;
+  }
+  .faq-item{
+    border:1px solid var(--line);
+    border-radius:14px;
+    background:#fff;
+    overflow:hidden;
+  }
+  .faq-q{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding:20px 24px;
+    text-align:right;
+    font-family:var(--display);
+    font-weight:700;
+    font-size:15.5px;
+    color:var(--ink-900);
+  }
+  .faq-q .plus{
+    width:26px;height:26px;
+    border-radius:50%;
+    background:var(--paper-dim);
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+    transition:transform .3s ease, background .3s ease;
+    position:relative;
+  }
+  .faq-q .plus svg{width:13px;height:13px;color:var(--ink-900);}
+  .faq-item.open .faq-q .plus{
+    background:var(--signal);
+    transform:rotate(135deg);
+  }
+  .faq-item.open .faq-q .plus svg{color:#fff;}
+  .faq-a{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .35s ease;
+  }
+  .faq-a-inner{
+    padding:0 24px 22px;
+    font-size:14.5px;
+    color:var(--slate-soft);
+  }
+
+  /* ============ CONTACT / CTA ============ */
+  .contact{
+    padding:120px 0;
+  }
+  .contact-panel{
+    background:var(--ink-900);
+    border-radius:32px;
+    padding:64px 56px;
+    position:relative;
+    overflow:hidden;
+    color:#fff;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:50px;
+    align-items:center;
+  }
+  .contact-panel::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:
+      radial-gradient(ellipse 600px 400px at 90% 0%, rgba(255,90,31,.18), transparent 60%),
+      radial-gradient(ellipse 500px 400px at 0% 100%, rgba(52,211,153,.12), transparent 60%);
+  }
+  .contact-left{position:relative;}
+  .contact-left .eyebrow{
+    background:rgba(255,90,31,.14);
+    border-color:rgba(255,90,31,.3);
+    color:#FFB48A;
+  }
+  .contact-left h2{
+    color:#fff;
+    font-size:clamp(26px,3.4vw,38px);
+    margin-bottom:16px;
+  }
+  .contact-left p{
+    color:var(--slate);
+    font-size:15.5px;
+    max-width:460px;
+    margin-bottom:32px;
+  }
+  .contact-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+  }
+
+  .contact-card{
+    position:relative;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:22px;
+    padding:32px 28px;
+    backdrop-filter:blur(10px);
+  }
+  .contact-card .phone-big{
+    font-family:var(--display);
+    font-weight:900;
+    font-size:30px;
+    color:#fff;
+    direction:ltr;
+    text-align:center;
+    margin-bottom:6px;
+    display:block;
+  }
+  .contact-card .phone-tag{
+    text-align:center;
+    font-size:12.5px;
+    color:var(--slate);
+    margin-bottom:24px;
+  }
+  .contact-divider{
+    height:1px;
+    background:rgba(255,255,255,.1);
+    margin:24px 0;
+  }
+  .contact-meta-row{
+    display:flex;
+    align-items:center;
+    gap:13px;
+    margin-bottom:14px;
+  }
+  .contact-meta-row:last-child{margin-bottom:0;}
+  .contact-meta-row svg{width:18px;height:18px;color:var(--mint);flex-shrink:0;}
+  .contact-meta-row span{font-size:13.5px;color:var(--slate);}
+
+  /* ============ FOOTER ============ */
+  .site-footer{
+    background:var(--ink-900);
+    color:var(--slate);
+    padding:64px 0 28px;
+    border-top:1px solid rgba(255,255,255,.06);
+  }
+  .footer-top{
+    display:grid;
+    grid-template-columns:1.3fr 1fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:46px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .footer-brand .brand{color:#fff;}
+  .footer-brand p{
+    font-size:13.5px;
+    margin-top:16px;
+    max-width:280px;
+    color:var(--slate);
+  }
+  .footer-col h4{
+    color:#fff;
+    font-size:14px;
+    font-weight:700;
+    margin-bottom:18px;
+  }
+  .footer-col ul{display:grid;gap:11px;}
+  .footer-col a{
+    font-size:13.5px;
+    color:var(--slate);
+    transition:color .2s ease;
+  }
+  .footer-col a:hover{color:var(--signal);}
+  .footer-bottom{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:14px;
+    padding-top:26px;
+    font-size:12.5px;
+  }
+
+  /* ============ STICKY MOBILE CALL BAR ============ */
+  .mobile-call-bar{
+    display:none;
+    position:fixed;
+    bottom:0; right:0; left:0;
+    z-index:250;
+    background:var(--ink-900);
+    padding:13px 20px;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    box-shadow:0 -8px 24px rgba(0,0,0,.3);
+  }
+  .mobile-call-bar a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#fff;
+    font-family:var(--display);
+    font-weight:700;
+    font-size:15px;
+  }
+  .mobile-call-bar svg{width:19px;height:19px;color:var(--signal);}
+
+  /* ============ SCROLL REVEAL ============ */
+  .reveal{
+    opacity:0;
+    transform:translateY(22px);
+    transition:opacity .7s cubic-bezier(.2,.8,.2,1), transform .7s cubic-bezier(.2,.8,.2,1);
+  }
+  .reveal.in{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;}
+    .gauge-panel{max-width:440px;margin:0 auto;}
+    .why-layout{grid-template-columns:1fr;}
+    .why-visual{position:static;}
+    .faq-layout{grid-template-columns:1fr;}
+    .process-track{grid-template-columns:repeat(2,1fr);row-gap:40px;}
+    .process-track::before{display:none;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);}
+    .stat-cell:nth-child(2){border-right:none;}
+    .stat-cell{border-bottom:1px solid rgba(255,255,255,.08);}
+    .voices-grid{grid-template-columns:1fr 1fr;}
+    .service-board{grid-template-columns:1fr 1fr;}
+    .service-card.featured{grid-column:span 2;}
+  }
+
+  @media (max-width:860px){
+    .main-nav{display:none;}
+    .phone-pill{display:none !important;}
+    .header-cta .btn-outline,
+    .header-cta .btn-signal{display:none;}
+    .nav-toggle{display:flex;}
+    .hero{padding:130px 0 80px;}
+    .hero-actions .btn{flex:1;}
+    .contact-panel{grid-template-columns:1fr;padding:42px 26px;}
+    .footer-top{grid-template-columns:1fr 1fr;}
+    body{padding-bottom:64px;}
+    .mobile-call-bar{display:flex;}
+  }
+
+  @media (max-width:640px){
+    .wrap{padding:0 20px;}
+    .service-board{grid-template-columns:1fr;}
+    .service-card.featured{grid-column:span 1;}
+    .voices-grid{grid-template-columns:1fr;}
+    .stats-grid{grid-template-columns:1fr 1fr;}
+    .process-track{grid-template-columns:1fr;}
+    .strip-row{flex-direction:column;align-items:flex-start;}
+    .footer-top{grid-template-columns:1fr;gap:30px;}
+    .footer-bottom{flex-direction:column;align-items:flex-start;}
+    .contact-panel{border-radius:22px;}
+    .services, .why, .voices, .faq, .contact, .process{padding:72px 0;}
+  }
+
+  /* Mobile nav drawer */
+  .mobile-drawer{
+    position:fixed;
+    inset:0;
+    z-index:300;
+    background:var(--ink-900);
+    display:flex;
+    flex-direction:column;
+    padding:24px 28px;
+    transform:translateX(100%);
+    transition:transform .4s cubic-bezier(.2,.8,.2,1);
+  }
+  .mobile-drawer.open{transform:translateX(0);}
+  .drawer-top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:50px;
+  }
+  .drawer-close{
+    width:42px;height:42px;
+    border-radius:10px;
+    background:rgba(255,255,255,.08);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .drawer-close svg{width:18px;height:18px;color:#fff;}
+  .drawer-nav{
+    display:grid;
+    gap:6px;
+  }
+  .drawer-nav a{
+    font-family:var(--display);
+    font-weight:700;
+    font-size:22px;
+    color:#fff;
+    padding:14px 6px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .drawer-foot{
+    margin-top:auto;
+    display:grid;
+    gap:14px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-row">
+    <a href="#top" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4z" stroke="#FF5A1F" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      صيانة مصر
+    </a>
+
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="#services">الخدمات</a>
+      <a href="#process">آلية العمل</a>
+      <a href="#why">لماذا نحن</a>
+      <a href="#voices">آراء العملاء</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <div class="header-cta">
+      <a href="tel:01035252823" class="btn btn-outline">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        01035252823
+      </a>
+      <a href="#contact" class="btn btn-signal">احجز فنيًا الآن</a>
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Drawer -->
+<div class="mobile-drawer" id="mobileDrawer">
+  <div class="drawer-top">
+    <a href="#top" class="brand" style="color:#fff;">صيانة مصر</a>
+    <button class="drawer-close" id="drawerClose" aria-label="إغلاق القائمة"><svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <nav class="drawer-nav" aria-label="قائمة الجوال">
+    <a href="#services" class="drawer-link">الخدمات</a>
+    <a href="#process" class="drawer-link">آلية العمل</a>
+    <a href="#why" class="drawer-link">لماذا نحن</a>
+    <a href="#voices" class="drawer-link">آراء العملاء</a>
+    <a href="#faq" class="drawer-link">الأسئلة الشائعة</a>
+    <a href="#contact" class="drawer-link">تواصل معنا</a>
+  </nav>
+  <div class="drawer-foot">
+    <a href="tel:01035252823" class="btn btn-signal btn-lg">اتصل الآن: 01035252823</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow"><span class="dot"></span> فريق فني متاح الآن في القاهرة الكبرى</span>
+        <h1>عطل جهازك لا ينتظر،<br>وفنيونا <em>لا يتأخرون</em>.</h1>
+        <p class="hero-lede">صيانة مصر تُرسل فنيًا معتمدًا إلى باب منزلك لإصلاح الغسالة أو الثلاجة أو التكييف أو البوتاجاز، بتشخيص دقيق وقطع غيار أصلية وضمان مكتوب على كل عملية صيانة.</p>
+        <div class="hero-actions">
+          <a href="tel:01035252823" class="btn btn-signal btn-lg">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            اطلب فنيًا الآن
+          </a>
+          <a href="#services" class="btn btn-outline btn-lg" style="color:#fff;border-color:rgba(255,255,255,.25);">تصفح الخدمات</a>
+        </div>
+        <div class="hero-trustline">
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> ضمان مكتوب على الصيانة</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> قطع غيار أصلية 100%</div>
+          <div class="trust-item"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> خدمة داخل المنزل</div>
+        </div>
+      </div>
+
+      <!-- Signature element: live gauge panel -->
+      <div class="gauge-panel reveal">
+        <div class="gauge-head">
+          <h3>مؤشر إنجاز الصيانة</h3>
+          <div class="gauge-live"><span class="dot"></span> مباشر</div>
+        </div>
+        <div class="gauge-wrap">
+          <svg class="gauge-svg" viewBox="0 0 240 150" id="gaugeSvg">
+            <path d="M20 130 A100 100 0 0 1 220 130" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="16" stroke-linecap="round"/>
+            <path id="gaugeArc" d="M20 130 A100 100 0 0 1 220 130" fill="none" stroke="url(#gaugeGrad)" stroke-width="16" stroke-linecap="round"
+                  stroke-dasharray="314" stroke-dashoffset="314"/>
+            <defs>
+              <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF5A1F"/>
+                <stop offset="100%" stop-color="#34D399"/>
+              </linearGradient>
+            </defs>
+            <circle id="gaugeNeedleBase" cx="120" cy="130" r="6" fill="#fff"/>
+            <line id="gaugeNeedle" x1="120" y1="130" x2="120" y2="46" stroke="#fff" stroke-width="3" stroke-linecap="round" transform="rotate(-90 120 130)"/>
+          </svg>
+          <div class="gauge-readout">
+            <div class="pct"><span id="gaugeNum">0</span>%</div>
+            <div class="label">معدل إصلاح الأعطال من أول زيارة</div>
+          </div>
+        </div>
+        <div class="gauge-stats">
+          <div class="gauge-stat"><div class="num">٤٥<span style="font-size:12px;">د</span></div><div class="lbl">متوسط الوصول</div></div>
+          <div class="gauge-stat"><div class="num">+٤٠٠٠</div><div class="lbl">جهاز تمت صيانته</div></div>
+          <div class="gauge-stat"><div class="num">٢٤/٧</div><div class="lbl">استجابة الطلبات</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM STRIP ============ -->
+  <section class="strip">
+    <div class="wrap strip-row">
+      <div class="strip-item">
+        <span class="strip-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v5m0 4h.01M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="strip-text"><strong>عطل مفاجئ؟</strong><span>تشخيص فوري داخل المنزل</span></div>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <div class="strip-text"><strong>قطع أصلية</strong><span>متوافقة مع نوع الجهاز وموديله</span></div>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="strip-text"><strong>ضمان حقيقي</strong><span>على القطعة والمجهود الفني</span></div>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div class="strip-text"><strong>سرعة تنفيذ</strong><span>غالبية الأعطال تُحل في زيارة واحدة</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">مجالات الصيانة</span>
+        <h2>كل جهاز منزلي رئيسي، فني واحد يكفي له</h2>
+        <p>لا داعي للاتصال بأكثر من جهة. فريقنا مدرب على إصلاح الأعطال الشائعة والمعقدة لكل هذه الأجهزة بنفس مستوى الدقة.</p>
+      </div>
+
+      <div class="service-board">
+        <article class="service-card featured reveal">
+          <div class="service-top">
+            <span class="service-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6z" stroke="#FF5A1F" stroke-width="1.7"/><circle cx="12" cy="14" r="5" stroke="#FF5A1F" stroke-width="1.7"/><circle cx="12" cy="14" r="1.6" fill="#FF5A1F"/><path d="M7 5h2M14 5h3" stroke="#FF5A1F" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <span class="service-tag">الأكثر طلبًا</span>
+          </div>
+          <h3>صيانة الغسالات الأوتوماتيك والعادية</h3>
+          <p class="service-desc">تشخيص دقيق لمشاكل عدم الدوران، تسريب المياه، الاهتزاز الزائد، وأعطال اللوحة الإلكترونية، مع إصلاح فوري يعيد الغسالة لكفاءتها الكاملة.</p>
+          <div class="service-meter">
+            <div class="service-meter-track"><div class="service-meter-fill" style="width:96%;"></div></div>
+            <span class="service-meter-label">٩٦٪ نجاح من أول زيارة</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top">
+            <span class="service-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M5 2h14a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z" stroke="#FF5A1F" stroke-width="1.7"/><path d="M4 9h16M8 5v2M8 13v6" stroke="#FF5A1F" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          </div>
+          <h3>صيانة الثلاجات</h3>
+          <p class="service-desc">حلول لمشاكل التبريد الضعيف، تسريب المياه، والأعطال الكهربائية، لكل الأنواع والموديلات.</p>
+          <div class="service-meter">
+            <div class="service-meter-track"><div class="service-meter-fill" style="width:92%;"></div></div>
+            <span class="service-meter-label">٩٢٪ نجاح من أول زيارة</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top">
+            <span class="service-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="6" width="20" height="10" rx="2" stroke="#FF5A1F" stroke-width="1.7"/><path d="M6 20l2-4M18 20l-2-4M7 11h.01M11 11h.01" stroke="#FF5A1F" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          </div>
+          <h3>صيانة التكييفات</h3>
+          <p class="service-desc">تنظيف وفحص شامل للوحدة الداخلية والخارجية لاستعادة كفاءة التبريد وإصلاح الأعطال الفنية.</p>
+          <div class="service-meter">
+            <div class="service-meter-track"><div class="service-meter-fill" style="width:90%;"></div></div>
+            <span class="service-meter-label">٩٠٪ نجاح من أول زيارة</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top">
+            <span class="service-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="7" cy="9" r="2.3" stroke="#FF5A1F" stroke-width="1.7"/><circle cx="17" cy="9" r="2.3" stroke="#FF5A1F" stroke-width="1.7"/><path d="M3 21V13a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v8" stroke="#FF5A1F" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          </div>
+          <h3>صيانة البوتاجازات</h3>
+          <p class="service-desc">إصلاح مشاكل الإشعال وتسريب الغاز وضبط الشعلات لضمان تشغيل آمن وسليم.</p>
+          <div class="service-meter">
+            <div class="service-meter-track"><div class="service-meter-fill" style="width:94%;"></div></div>
+            <span class="service-meter-label">٩٤٪ نجاح من أول زيارة</span>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top">
+            <span class="service-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4.5 13.5H11L9 22l9.5-13.5H12l1-6.5z" stroke="#FF5A1F" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+          </div>
+          <h3>أجهزة كهربائية أخرى</h3>
+          <p class="service-desc">صيانة الميكروويف والسخانات وباقي الأجهزة الكهربائية المنزلية بنفس مستوى الدقة.</p>
+          <div class="service-meter">
+            <div class="service-meter-track"><div class="service-meter-fill" style="width:88%;"></div></div>
+            <span class="service-meter-label">٨٨٪ نجاح من أول زيارة</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="services-cta reveal">
+        <p><strong>جهازك معطل الآن؟</strong>اطلب فنيًا واحصل على تشخيص مبدئي مجاني عبر الهاتف.</p>
+        <a href="tel:01035252823" class="btn btn-ghost-dark">اتصل: 01035252823</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">آلية العمل</span>
+        <h2>من مكالمة الهاتف إلى جهاز يعمل، في ٤ خطوات</h2>
+        <p>عملية واضحة ومباشرة، مصممة لتوفير وقتك من أول اتصال حتى تسليم الجهاز جاهزًا.</p>
+      </div>
+      <div class="process-track">
+        <div class="process-step reveal">
+          <div class="process-index">١</div>
+          <h3>اتصل أو احجز أونلاين</h3>
+          <p>تواصل معنا عبر الهاتف ووصف العطل بإيجاز، أو احجز موعدًا مناسبًا لك.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-index">٢</div>
+          <h3>تحديد الموعد</h3>
+          <p>نرسل فنيًا متخصصًا في الموعد المتفق عليه، مع إمكانية الخدمة في نفس اليوم.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-index">٣</div>
+          <h3>تشخيص وتسعير شفاف</h3>
+          <p>فحص دقيق للجهاز وتحديد تكلفة الإصلاح بوضوح قبل البدء، بدون رسوم مخفية.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-index">٤</div>
+          <h3>إصلاح وضمان</h3>
+          <p>تنفيذ الصيانة باستخدام قطع أصلية، وتسليم الجهاز مع ضمان مكتوب.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-band reveal">
+      <div class="wrap" style="padding:0;">
+        <div class="stats-grid">
+          <div class="stat-cell"><div class="stat-num"><span>+</span>4000</div><div class="stat-lbl">جهاز تمت صيانته</div></div>
+          <div class="stat-cell"><div class="stat-num">24<span>/7</span></div><div class="stat-lbl">خدمة عملاء دائمة</div></div>
+          <div class="stat-cell"><div class="stat-num">45</div><div class="stat-lbl">دقيقة متوسط الوصول</div></div>
+          <div class="stat-cell"><div class="stat-num">98<span>%</span></div><div class="stat-lbl">رضا العملاء</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US ============ -->
+  <section class="why" id="why">
+    <div class="wrap why-layout">
+      <div class="why-visual reveal">
+        <h3>ضمان صيانة مصر</h3>
+        <p>كل عملية صيانة تخرج من عندنا موثقة ومضمونة، بدون استثناءات.</p>
+        <div class="warranty-badge">
+          <span class="ring"><svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><strong>ضمان مكتوب</strong><span>على القطع والمجهود الفني</span></div>
+        </div>
+        <div class="warranty-badge">
+          <span class="ring"><svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><strong>تسعير شفاف</strong><span>تعرف التكلفة قبل بدء العمل</span></div>
+        </div>
+        <div class="warranty-badge">
+          <span class="ring"><svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><strong>فنيون مدربون</strong><span>خبرة موثقة في كل الماركات</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-head reveal" style="margin-bottom:30px;">
+          <span class="eyebrow">لماذا صيانة مصر</span>
+          <h2>ست أسباب يثق بها عملاؤنا فينا كل يوم</h2>
+        </div>
+        <div class="why-list">
+          <div class="why-row reveal">
+            <span class="why-num">01</span>
+            <div><h3>استجابة سريعة داخل المنزل</h3><p>نصل إليك في أسرع وقت ممكن، مع إمكانية تنفيذ الخدمة في نفس اليوم دون نقل الجهاز.</p></div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-num">02</span>
+            <div><h3>فريق فني متخصص</h3><p>فنيون مدربون على أعلى مستوى للتعامل مع جميع أنواع وماركات الأجهزة المنزلية باحترافية.</p></div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-num">03</span>
+            <div><h3>أسعار واضحة بدون مفاجآت</h3><p>تكلفة الصيانة محددة وشفافة بالكامل، تُبلَّغ بها قبل بدء أي عمل وبدون رسوم خفية.</p></div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-num">04</span>
+            <div><h3>ضمان حقيقي على كل عملية</h3><p>نمنحك ضمانًا مكتوبًا على أعمال الصيانة وقطع الغيار المستخدمة لراحة بالك التامة.</p></div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-num">05</span>
+            <div><h3>قطع غيار أصلية فقط</h3><p>نستخدم قطع غيار عالية الجودة تطابق موديل جهازك لضمان أداء يدوم لفترة أطول.</p></div>
+          </div>
+          <div class="why-row reveal">
+            <span class="why-num">06</span>
+            <div><h3>خدمة عملاء على مدار اليوم</h3><p>فريق دعم متاح للرد على استفساراتك وتنسيق موعد الصيانة في أي وقت تحتاجه.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="voices" id="voices">
+    <div class="wrap">
+      <div class="section-head centered reveal">
+        <span class="eyebrow">آراء العملاء</span>
+        <h2>تجارب حقيقية مع فريق صيانة مصر</h2>
+        <p>هذا ما يقوله العملاء بعد تجربة الخدمة في منازلهم.</p>
+      </div>
+      <div class="voices-grid">
+        <article class="voice-card reveal">
+          <div class="voice-stars">★★★★★</div>
+          <p class="voice-text">الفني وصل في الموعد بالظبط وشخّص عطل الغسالة بسرعة. الأسعار كانت واضحة من الأول وما في أي مفاجآت.</p>
+          <div class="voice-who"><span class="voice-avatar">س.م</span><div><strong>سارة محمود</strong><span>مدينة نصر، القاهرة</span></div></div>
+        </article>
+        <article class="voice-card reveal">
+          <div class="voice-stars">★★★★★</div>
+          <p class="voice-text">ثلاجتي كانت بتسرب مياه من فترة، وحد قبل كده ما عرفش يحل المشكلة. صيانة مصر حلّوها من أول زيارة والحمد لله شغل نضيف.</p>
+          <div class="voice-who"><span class="voice-avatar">أ.ع</span><div><strong>أحمد عبد الله</strong><span>المعادي، القاهرة</span></div></div>
+        </article>
+        <article class="voice-card reveal">
+          <div class="voice-stars">★★★★★</div>
+          <p class="voice-text">التكييف بقى بيبرد زي الأول بعد الصيانة. الفني محترم وشرحلي إيه المشكلة بالظبط قبل ما يبدأ يشتغل.</p>
+          <div class="voice-who"><span class="voice-avatar">م.ك</span><div><strong>منى كمال</strong><span>الشيخ زايد، الجيزة</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="wrap faq-layout">
+      <div class="faq-side reveal">
+        <span class="eyebrow">الأسئلة الشائعة</span>
+        <h2>كل ما تحتاج معرفته قبل الحجز</h2>
+        <p>إجابات سريعة على الأسئلة الأكثر تكرارًا من عملائنا. لو سؤالك مش موجود، تواصل معنا مباشرة.</p>
+        <a href="tel:01035252823" class="btn btn-signal">تحدث مع فريقنا</a>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q"><span>هل الزيارة وتشخيص العطل لها تكلفة؟</span><span class="plus"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-inner">نوفر تشخيصًا مبدئيًا عبر الهاتف مجانًا. عند الزيارة، يُعلمك الفني بتكلفة الإصلاح كاملة قبل البدء في أي عمل، بدون أي رسوم مخفية.</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q"><span>كم يستغرق وصول الفني إلى المنزل؟</span><span class="plus"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-inner">في غالبية المناطق، يصل الفني خلال 45 دقيقة من تأكيد الطلب، مع إمكانية تنفيذ الخدمة في نفس اليوم.</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q"><span>ما مدة الضمان على أعمال الصيانة؟</span><span class="plus"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-inner">نمنح ضمانًا مكتوبًا يغطي القطعة المستبدلة والمجهود الفني المبذول، يُحدد تفصيليًا عند تسليم الجهاز.</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q"><span>هل تستخدمون قطع غيار أصلية؟</span><span class="plus"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-inner">نعم، نحرص على استخدام قطع غيار أصلية ومتوافقة مع موديل جهازك لضمان كفاءة التشغيل وإطالة عمره الافتراضي.</div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q"><span>هل الخدمة متاحة في كل أوقات اليوم؟</span><span class="plus"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a"><div class="faq-a-inner">خدمة العملاء متاحة على مدار اليوم لاستقبال طلباتك وتنسيق موعد الصيانة في الوقت الذي يناسبك.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-panel">
+        <div class="contact-left reveal">
+          <span class="eyebrow">جاهزون لاستقبال طلبك</span>
+          <h2>جهازك يحتاج فنيًا؟ نحن على بُعد مكالمة واحدة</h2>
+          <p>فريق صيانة مصر متاح الآن لتحديد موعد الصيانة وإرسال الفني المناسب إلى عنوانك في أسرع وقت.</p>
+          <div class="contact-actions">
+            <a href="tel:01035252823" class="btn btn-signal btn-lg">اتصل الآن: 01035252823</a>
+            <a href="#services" class="btn btn-outline btn-lg" style="color:#fff;border-color:rgba(255,255,255,.25);">تصفح الخدمات</a>
+          </div>
+        </div>
+        <div class="contact-card reveal">
+          <span class="phone-big">01035252823</span>
+          <span class="phone-tag">خط ساخن لحجز الصيانة الفورية</span>
+          <div class="contact-divider"></div>
+          <div class="contact-meta-row"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3m6-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8"/></svg><span>متاحون على مدار اليوم، طوال أيام الأسبوع</span></div>
+          <div class="contact-meta-row"><svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8"/></svg><span>خدمة تغطي القاهرة الكبرى والجيزة</span></div>
+          <div class="contact-meta-row"><svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8"/></svg><span>ضمان مكتوب على كل عملية صيانة</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#top" class="brand">صيانة مصر</a>
+        <p>فريق فني معتمد لصيانة الأجهزة المنزلية داخل منزلك، بضمان حقيقي وقطع غيار أصلية وخدمة عملاء على مدار اليوم.</p>
+      </div>
+      <div class="footer-col">
+        <h4>الخدمات</h4>
+        <ul>
+          <li><a href="#services">صيانة الغسالات</a></li>
+          <li><a href="#services">صيانة الثلاجات</a></li>
+          <li><a href="#services">صيانة التكييفات</a></li>
+          <li><a href="#services">صيانة البوتاجازات</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>الشركة</h4>
+        <ul>
+          <li><a href="#why">لماذا نحن</a></li>
+          <li><a href="#process">آلية العمل</a></li>
+          <li><a href="#voices">آراء العملاء</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li><a href="tel:01035252823" style="direction:ltr;display:inline-block;">01035252823</a></li>
+          <li><a href="#contact">احجز فنيًا الآن</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 صيانة مصر. جميع الحقوق محفوظة.</span>
+      <span>خدمة سريعة · فنيون متخصصون · ضمان حقيقي</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky call bar -->
+<div class="mobile-call-bar">
+  <a href="tel:01035252823">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    اتصل الآن: 01035252823
+  </a>
+</div>
+
+<script>
+  // Header scroll state
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 30);
+  }, { passive:true });
+
+  // Mobile drawer
+  const navToggle = document.getElementById('navToggle');
+  const drawer = document.getElementById('mobileDrawer');
+  const drawerClose = document.getElementById('drawerClose');
+  function openDrawer(){ drawer.classList.add('open'); navToggle.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+  function closeDrawer(){ drawer.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+  navToggle.addEventListener('click', openDrawer);
+  drawerClose.addEventListener('click', closeDrawer);
+  document.querySelectorAll('.drawer-link').forEach(a => a.addEventListener('click', closeDrawer));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const btn = item.querySelector('.faq-q');
+    const ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(o => {
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(prefersReducedMotion){
+    revealEls.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.12, rootMargin:'0px 0px -40px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  }
+
+  // Hero gauge animation (runs once on load)
+  function animateGauge(){
+    const arc = document.getElementById('gaugeArc');
+    const needle = document.getElementById('gaugeNeedle');
+    const num = document.getElementById('gaugeNum');
+    if(!arc) return;
+    const target = 96; // % success readout
+    const circumference = 314;
+    const duration = prefersReducedMotion ? 0 : 1600;
+    const start = performance.now();
+
+    function tick(now){
+      const t = duration === 0 ? 1 : Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - t, 3);
+      const value = Math.round(target * eased);
+      num.textContent = value;
+      arc.setAttribute('stroke-dashoffset', circumference - (circumference * (eased * (target/100))));
+      const angle = -90 + (180 * eased * (target/100));
+      needle.setAttribute('transform', `rotate(${angle} 120 130)`);
+      if(t < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  window.addEventListener('load', animateGauge);
+</script>
+
+</body>
+</html>
